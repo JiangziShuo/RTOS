@@ -1,0 +1,12 @@
+rtos\lib_math.o: ..\UCOSIII\uC-LIB\lib_math.c
+rtos\lib_math.o: ..\UCOSIII\uC-LIB\lib_math.h
+rtos\lib_math.o: ..\UCOSIII\uC-CPU\ARM-Cortex-M3\RealView\cpu.h
+rtos\lib_math.o: ..\UCOSIII\uC-CPU\cpu_def.h
+rtos\lib_math.o: ..\Core\Src\OS\cpu_cfg.h
+rtos\lib_math.o: ..\UCOSIII\uC-CPU\cpu_core.h
+rtos\lib_math.o: ..\UCOSIII\uC-LIB\lib_def.h
+rtos\lib_math.o: ..\UCOSIII\uC-LIB\lib_mem.h
+rtos\lib_math.o: ..\UCOSIII\uC-CPU\cpu_core.h
+rtos\lib_math.o: ..\Core\Src\OS\lib_cfg.h
+rtos\lib_math.o: ..\UCOSIII\uC-LIB\lib_str.h
+rtos\lib_math.o: ..\UCOSIII\uC-LIB\lib_ascii.h
